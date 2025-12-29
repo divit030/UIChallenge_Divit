@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bgblack"
+    android:fitsSystemWindows="true"
+    >
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="0dp"
+
+                android:fontFamily="@font/poppins_black"
+                android:rotationX="0"
+                android:text="Profile Setup"
+                android:textAlignment="center"
+                android:textAllCaps="true"
+
+                android:textColor="@color/profilesetup"
+
+
+                android:textSize="35sp"
+                tools:layout_editor_absoluteX="131dp"
+                tools:layout_editor_absoluteY="20dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:fontFamily="@font/poppins_semibold"
+                android:text="Welcome!!"
+                android:textColor="@color/welcome"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="154dp" />
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="20dp"
+                android:layout_gravity="center"
+                app:cardBackgroundColor="@color/cardbg"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+
+                    android:layout_width="410dp"
+                    android:layout_height="500dp"
+                    android:orientation="vertical">
+
+                    <TextView
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginVertical="4dp"
+                        android:fontFamily="@font/poppins_light"
+
+
+                        android:translationX="-16dp"
+
+                        android:text="Complete your profile to continue"
+                        android:textAlignment="center"
+
+                        android:textColor="@color/welcome"
+                        android:textSize="19sp"
+                        android:textStyle="bold"
+                        android:typeface="serif" />
+
+
+                    <ImageView
+                        android:layout_width="200dp"
+                        android:layout_height="130dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="2dp"
+                        android:background="@drawable/bg_profile_image"
+                        android:padding="26dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/user_logo3"
+                        android:translationX="-15dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="8dp"
+                        android:layout_marginTop="0dp"
+                        android:text="Name"
+                        android:layout_marginBottom="5dp"
+                        android:textColor="@color/text"
+                        android:textSize="19sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxStrokeColor="@color/black"
+                        app:boxStrokeWidth="14dp"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etName"
+                            android:layout_width="350dp"
+                            android:layout_height="60dp"
+
+                            android:background="@drawable/inputtextbg"
+                            android:hint="Enter your name"
+
+                            android:inputType="textPersonName"
+                            android:padding="18dp"
+
+
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/background1" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="8dp"
+                        android:layout_marginTop="20dp"
+                        android:text="Age"
+                        android:textColor="@color/text"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxStrokeColor="@color/black"
+                        app:boxStrokeWidth="1dp"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etAge"
+                            android:layout_width="350dp"
+                            android:layout_height="60dp"
+                            android:layout_gravity="start"
+                            android:background="@drawable/inputtextbg"
+                            android:hint="Enter your age"
+                            android:inputType="number"
+                            android:padding="16dp"
+
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/background1" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                        <LinearLayout
+                            android:layout_width="410dp"
+                            android:layout_gravity="center"
+                            android:layout_height="90dp"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="16dp"
+                            android:background="@color/lastpart"
+                            android:layout_marginTop="25dp"
+                            tools:layout_editor_absoluteX="40dp"
+                            tools:layout_editor_absoluteY="458dp">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Verification Status"
+                                    android:textColor="@color/verification"
+                                    android:textSize="25sp"
+                                    android:translationX="4dp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tvStatus"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="4dp"
+                                    android:text="Not verified"
+                                    android:textColor="@color/primary_variant"
+                                    android:textSize="18sp"
+                                    android:translationX="4dp"/>
+                            </LinearLayout>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnVerify"
+
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:backgroundTint="@color/verifybtn"
+                                android:paddingHorizontal="22dp"
+                                app:elevation="20dp"
+                                android:text="Verify"
+                                android:translationX="-35dp"
+                                android:textColor="@color/continuebtn"
+                                android:textSize="20dp"
+                                app:cornerRadius="10dp" />
+
+                        </LinearLayout>
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnContinue"
+                android:layout_width="match_parent"
+                android:layout_height="65dp"
+                android:layout_marginTop="60dp"
+                android:backgroundTint="@color/secondary"
+                android:text="Continue"
+                android:textColor="@color/continuebtn"
+                android:textSize="27sp"
+                android:textStyle="bold"
+                android:translationY="-40dp"
+                app:cornerRadius="15dp" />
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

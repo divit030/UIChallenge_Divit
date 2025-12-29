@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="inputtext">#818085</color>
+    <color name="primary_variant">#BD0404</color>
+    <color name="secondary">#2172FF</color>
+    <color name="white">#CCFFFFFF</color>
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+<!--    <color name="background">#000000</color>-->
+    <color name="background1">#121212</color>
+    <color name="text">#000000</color>
+    <color name="black">#000000</color>
+    <color name="welcome">#1B1919</color>
+    <color name="profilesetup">#EE1B1A1A</color>
+    <color name="continuebtn">#FFFFFF</color>
+    <color name="verification">#EE332E2E</color>
+    <color name="verifybtn">#2172FF</color>
+    <color name="cardbg">#2BFFFFFF</color>
+    <color name="lastpart">#ABFFFFFF</color>
+    <color name="inputbg">#EE767676</color>
+</resources>
